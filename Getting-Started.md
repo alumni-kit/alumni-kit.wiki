@@ -2,9 +2,15 @@
 1. Download the latest release by visiting: https://github.com/alumni-kit/alumni-kit/releases
 1. Unzip the file
 1. Double click `Alumni Address Book`
+
+### macOS
 1. If you get a popup that warns you that you can't open the Alumni Address Book click `OK`
 1. Go to System Preferences by clicking the System Preferences icon in the Dock or choose `Apple Menu > System Preferences`
 1. In the General tab, underneath `Allow apps downloaded from`, there should be a message that says: `"Alumni Address Book" was blocked from opening because it is not from an identified developer.` Click `Open Anyway`
+
+### Windows
+* If you get a popup with `Search for app in the Store?` Click `No`.
+* If you get a popup with `Do you want to allow this app from an unknown publisher to make changes to your device?` Click `Yes`.
 
 ## Importing a CSV
 1. It will ask you for an API key. Copy and paste your API key into the textbox, and click `Save & Continue`.
