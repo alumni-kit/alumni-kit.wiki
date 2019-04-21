@@ -1,4 +1,4 @@
-## Starting the Application
+## Starting the Application (macOS)
 1. Download the latest release by visiting: https://github.com/alumni-kit/alumni-kit/releases
 1. Unzip the file
 1. Double click `Alumni Address Book`
