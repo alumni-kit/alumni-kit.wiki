@@ -1,1 +1,1 @@
-Welcome to the alumni-kit wiki!
+Welcome to the Alumni Address Book wiki!
